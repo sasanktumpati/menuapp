@@ -1,41 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "day": "Monday",
-    "breakfast": [
-      "Choice of Egg",
-      "Moth Sprout ",
-      "Chocos",
-      "Bread + Butter + Jam",
-      "Vada Pav",
-      "Sweet Daliya",
-      "Green Chutney/Lahsun Chutney/Fry Chilli",
-      "Orange",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
-      "Milk"
-    ],
-    "lunch": [
-      "Green Salad (cucumber, Beet Root, Carrot,raddish)",
-      "Raw Banana Masala",
-      "Veg Jalfrezi",
-      "Butter Dal",
-      "Chapati",
-      "Soya Chunk Rice",
-      "Masala Chaas",
-      "Sambar",
-      "Tomato Chutney"
-    ],
-    "dinner": [
-      "Masala Fries",
-      "Shahi Paneer",
-      "Dal Makhani (urad Sabut + Chana Dal + Rajma)",
-      "Garlic Naan/Chapati",
-      "Navaratan Pulao",
-      "Gajjar Ka Halwa",
-      "Pyaaz Ki Chutney"
-    ]
-  },
-  {
     "date": "2026-12-01",
     "day": "Tuesday",
     "breakfast": [
@@ -106,7 +70,7 @@
       "Plain Rice",
       "Veg Hot and Sour Soup",
       "Rasam",
-      "Coriander Chutney"
+      "Lasun Chutney"
     ]
   },
   {
@@ -170,7 +134,7 @@
       "Mix Veg Raita",
       "Butter Scotch I/C",
       "Sambar",
-      "Pyaaz Ki Chutney"
+      "Lasun Chutney"
     ],
     "dinner": [
       "Green Salad (cucumber, Beet Root, Carrot,raddish)",
@@ -180,7 +144,7 @@
       "Peas Pulao",
       "Chapti",
       "Rasam",
-      "Tomato Chutney"
+      "Lasun Chutney"
     ]
   },
   {
@@ -208,7 +172,7 @@
       "Lahsun Chutney (dry)"
     ],
     "dinner": [
-      "Pasta Salad (red Sauce)",
+      "Papadi Chaat (more Papadi)",
       "Methi Mutter Masala",
       "Whole Masoor Dal",
       "Chapati",
@@ -235,7 +199,7 @@
       "Milk"
     ],
     "lunch": [
-      "Green Salad (cucumber, Beet Root, Carrot,raddish)",
+      "Koshimbir Salad",
       "Paneer Lababdar",
       "Chicken Biryani",
       "Naan/Chapati(limited)",
@@ -246,7 +210,7 @@
       "Tomato Chutney"
     ],
     "dinner": [
-      "Papadi Chaat (more Papadi)",
+      "Green Salad (cucumber, Beet Root, Carrot,raddish)",
       "Aloo Palak",
       "Moong Dal Tadka",
       "Chapati",
@@ -310,7 +274,7 @@
       "Milk"
     ],
     "lunch": [
-      "Koshimbir Salad",
+      "Peanut Chaat (60% + 40%)",
       "Gobhi Mutter",
       "Palak Corn",
       "Dal Makhani",
@@ -421,7 +385,7 @@
       "O"
     ],
     "lunch": [
-      "Peanut Chaat (60% + 40%)",
+      "Koshimbir Salad",
       "Capsicum Pitla",
       "Aloo Gobhi",
       "Dal Makhani",
@@ -470,13 +434,13 @@
     ],
     "dinner": [
       "Bhel Puri (sep Veg & Mix with Papadi )",
-      "Carrot, Beans, Green Peas, Cabbage",
+      "Sarson Ka Saag",
       "Dal Makhani (urad Sabut + Chana Dal + Rajma)",
-      "Chapati",
+      "Missi Roti/Chapati",
       "Onion Rice",
       "Veg Clear Soup",
       "Rasam",
-      "Sweet & Green Chutney"
+      "Pyaaz Ki Chutney"
     ]
   },
   {
@@ -573,7 +537,7 @@
       "Plain Rice",
       "Plain Curd",
       "Sambar",
-      "Tomato Chutney"
+      "Lasun Chutney"
     ],
     "dinner": [
       "Lemon + Onion",
@@ -584,7 +548,7 @@
       "Tomato Soup",
       "Rasam",
       "Milk Cake (spel",
-      "Pyaaz Ki Chutney"
+      "Lahsun Chutney"
     ]
   },
   {
