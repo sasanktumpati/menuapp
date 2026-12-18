@@ -1,29 +1,97 @@
 [
   {
-    "date": "2026-12-01",
-    "day": "Tuesday",
+    "date": "2026-12-18",
+    "day": "Friday",
     "breakfast": [
-      "Choice of Egg",
-      "Moong Sprout (Ã Â¤ÂÃ Â¤ÂÃ Â¤ÂÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¿Ã Â¤Â¤)",
+      "Choice of Egg 2pcs",
       "Cornflakes",
-      "Bread + Butter + Jam",
-      "Onion Tomato Utappam",
-      "Sambar",
-      "Peanut Chutney",
-      "Banana",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
+      "Bread + Jam",
+      "Seviya Upma",
+      "Sweet Daliya",
+      "Adrak Chutney",
+      "Papaya",
+      "Tea + Coffee",
+      "Milk( 250ml)"
+    ],
+    "lunch": [
+      "Green Salad",
+      "Veg. Kofta Curry",
+      "Mix. Dal Tadka",
+      "Chapati",
+      "Plain Rice",
+      "Mix Veg Raita",
+      "Lahsun Chutney"
+    ],
+    "dinner": [
+      "Papdi Chat",
+      "Aloo Mutter",
+      "Moong Dal Tadka",
+      "Plain Rice",
+      "Chapati",
+      "Lahsun Chutney",
+      "Pineapple Halwa",
+      "Note:-"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "day": "Saturday",
+    "breakfast": [
+      "Choice of Egg 2pcs",
+      "Cornflakes",
+      "Bread + Jam",
+      "Masala Dosa",
+      "Sambhar",
+      "Coconut Chutney",
+      "Pineapple",
+      "Tea + Coffee",
       "Milk"
     ],
     "lunch": [
-      "Corn Chaat",
-      "Gobhi Mutter Dry",
-      "Rajma Masala",
-      "Red Masoor Dal",
-      "Azwaini Paratha/Chapati(limited)",
+      "Crispy Corn",
+      "Black Chana Masala",
+      "Butter/Curd",
+      "Aloo Paratha",
       "Plain Rice",
-      "Plain Curd",
-      "Sambar",
-      "Pyaaz Ki Chutney"
+      "Green Chutney",
+      "Lahsun Chutney"
+    ],
+    "dinner": [
+      "Green Salad",
+      "Soya Handi",
+      "Dal Masoor",
+      "Chapati",
+      "Plain Rice",
+      "Lahsun Chutney",
+      "Manchow Soup",
+      "1. Choice Off Egg (breakfast) Is Limited- (2 Egg)",
+      "3- Fruits( Breakfast ) Limited- 1 Portion",
+      "5. Chicken Dish Is Limited -2 Pc with Curry",
+      "Charges Per Meal -"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "day": "Sunday",
+    "breakfast": [
+      "Choice of Egg 2pcs",
+      "Cornflakes",
+      "Bread + Jam",
+      "Masala S/W",
+      "Sweet Daliya",
+      "Tomato Ketchup",
+      "Cut Apple",
+      "Tea + Coffee",
+      "Milk"
+    ],
+    "lunch": [
+      "Onion Salad",
+      "Matar Paneer",
+      "Chicken Curry",
+      "Chapati",
+      "Biryani Pulav",
+      "Boondi Raita",
+      "Lahsun Chutney"
     ],
     "dinner": [
       "Lemon + Onion",
@@ -31,596 +99,481 @@
       "Chole Masala",
       "Puri/Chapati (ltd)",
       "Jeera Rice",
-      "Rasam",
-      "Pineapple Sheera",
-      "Pyaaz Ki Chutney"
+      "Lahsun Chutney",
+      "Boondi Raita",
+      "Breakfast/-85"
     ]
   },
   {
-    "date": "2026-12-02",
-    "day": "Wednesday",
+    "date": "2026-12-21",
+    "day": "Monday",
     "breakfast": [
-      "Choice of Egg",
-      "Boiled Soya Bean Sprout",
-      "Chocos",
-      "Bread + Butter + Jam",
-      "Mix Veg Poha",
-      "Sev",
-      "Onion + Lemon",
-      "Cut Pineapple",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
+      "Choice of Egg 2pcs",
+      "Cornflakes",
+      "Bread + Jam",
+      "Aloo Paratha",
+      "Curd",
+      "Pickel",
+      "Banana",
+      "Tea + Coffee",
       "Milk"
     ],
     "lunch": [
-      "Green Salad (cucumber, Beet Root, Carrot,raddish)",
-      "Paneer Home Style (chopped Gravy)",
-      "Butter Chicken",
-      "Tikona Paratha",
-      "Soya Rice",
-      "Boondi Riata",
-      "Chocolate Chip I/C",
-      "Sambar",
-      "Lahsun Chutney (dry)"
-    ],
-    "dinner": [
-      "Hara Bhara Kebab",
-      "Dum Aloo",
-      "Dal Makhani (urad Sabut + Chana Dal + Rajma)",
+      "Green Salad",
+      "Aloo Gobi Adraki",
+      "Rajma Rasila",
       "Chapati",
       "Plain Rice",
-      "Veg Hot and Sour Soup",
-      "Rasam",
-      "Lasun Chutney"
+      "Rice Kheer",
+      "Lahsun Chutney"
+    ],
+    "dinner": [
+      "Pasta Salad",
+      "Dum Aloo",
+      "Dal Maharani",
+      "Chapati",
+      "Plain Rice",
+      "Lahsun Chutney",
+      "Palak Soup",
+      "Lunch 95/- (special Meal 125/-)"
     ]
   },
   {
-    "date": "2026-12-03",
-    "day": "Thursday",
+    "date": "2026-12-22",
+    "day": "Tuesday",
     "breakfast": [
-      "Choice of Egg",
-      "Moth Sprout (Ã Â¤ÂÃ Â¤ÂÃ Â¤ÂÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¿Ã Â¤Â¤)",
+      "Choice of Egg 2pcs",
       "Cornflakes",
-      "Bread + Butter + Jam",
-      "Vada Pav",
-      "Millets Porridge",
-      "Green Chutney/Lahsun Chutney/Fry Chilli",
-      "Orange",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
+      "Bread + Jam",
+      "Onion Uttapam",
+      "Sambar",
+      "Coconut Chutney",
+      "Papaya",
+      "Tea + Coffee",
       "Milk"
     ],
     "lunch": [
       "Fryms",
-      "Soya Masala Dry",
       "Kadhi Pakoda",
-      "Veg Khichdi",
+      "Veg. Khichdi",
+      "Madrasi Aloo",
       "Chapati",
       "Plain Rice",
-      "Plain Curd",
-      "Sambar",
-      "Tomato Chutney"
+      "Lahsun Chutney"
     ],
     "dinner": [
-      "Medu Wada",
-      "Masala Dosa",
-      "Sambhar",
-      "Coconut Chutney",
-      "Jeera Rice",
-      "Chapati (ltd)",
-      "Lauki Halwa"
+      "Green Salad",
+      "Sarso Ka Saag",
+      "Dal Lahsooni",
+      "Missi Roti/Chapati Ltd",
+      "Plain Rice",
+      "Lahsun Chutney",
+      "Sooji Sheera",
+      "2. Milk Is Limited - 250ml",
+      "4. Dessert Is Limited -1 Portion"
     ]
   },
   {
-    "date": "2026-12-04",
-    "day": "Friday",
-    "breakfast": [
-      "Choice of Egg",
-      "Boiled Soya Sprout",
-      "Chocos",
-      "Bread + Butter + Jam",
-      "Rawa Idli",
-      "Sambar",
-      "Coconut Chutney",
-      "Papaya",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
-      "Milk"
-    ],
-    "lunch": [
-      "Veg Bullets",
-      "Mix Veg Dry",
-      "Mix Kathol",
-      "Moong Dal Tadka",
-      "Chapati",
-      "Jeera Rice",
-      "Mix Veg Raita",
-      "Butter Scotch I/C",
-      "Sambar",
-      "Lasun Chutney"
-    ],
-    "dinner": [
-      "Green Salad (cucumber, Beet Root, Carrot,raddish)",
-      "Soya Chaap",
-      "Egg Curry",
-      "Butter Dal Tadka",
-      "Peas Pulao",
-      "Chapti",
-      "Rasam",
-      "Lasun Chutney"
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "day": "Saturday",
-    "breakfast": [
-      "Choice of Egg",
-      "Boiled Mix Sprout Tadka",
-      "Cornflakes",
-      "Bread + Butter + Jam",
-      "Veg Upma",
-      "Sweet Daliya",
-      "Tomato Chutney",
-      "Cut Apple",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
-      "Milk"
-    ],
-    "lunch": [
-      "Crispy Corn",
-      "Ragda Mutter",
-      "Curd/Butter",
-      "Mix Veg Paratha",
-      "Plain Rice",
-      "Sambar",
-      "Lahsun Chutney (dry)"
-    ],
-    "dinner": [
-      "Papadi Chaat (more Papadi)",
-      "Methi Mutter Masala",
-      "Whole Masoor Dal",
-      "Chapati",
-      "Plain Rice",
-      "Manchow Soup",
-      "Rasam",
-      "Chocolate Barfi",
-      "Pyaaz Ki Chutney"
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "day": "Sunday",
-    "breakfast": [
-      "Choice of Egg",
-      "Boiled Soya Sprout",
-      "Chocos",
-      "Bread + Butter + Jam",
-      "Misal Pav",
-      "Millets Porridge",
-      "Onion + Lemon",
-      "Guava",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
-      "Milk"
-    ],
-    "lunch": [
-      "Koshimbir Salad",
-      "Paneer Lababdar",
-      "Chicken Biryani",
-      "Naan/Chapati(limited)",
-      "Kashmiri Pulao",
-      "Sambar",
-      "Boondi Raita",
-      "Mango/C",
-      "Tomato Chutney"
-    ],
-    "dinner": [
-      "Green Salad (cucumber, Beet Root, Carrot,raddish)",
-      "Aloo Palak",
-      "Moong Dal Tadka",
-      "Chapati",
-      "Plain Rice",
-      "Tomato Soup",
-      "Rasam",
-      "Tomato Chutney"
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "day": "Monday",
-    "breakfast": [
-      "Choice of Egg",
-      "Boiled Mix Sprout Tadka",
-      "Cornflakes",
-      "Bread + Butter + Jam",
-      "Masala Dosa",
-      "Sambhar",
-      "Peanut Chutney",
-      "Cut Pineapple",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
-      "Milk"
-    ],
-    "lunch": [
-      "Sabudana Vada",
-      "Baingan Bharta",
-      "Rajma Raseela (well Cooked)",
-      "Dal Panchratan (chana Dal + Urad Chilka + Red Masoor + Arhar Dal + Moong Chilka",
-      "Sattu Ke Parathe",
-      "Plain Rice",
-      "Plain Curd",
-      "Sambar",
-      "Pyaaz Ki Chutney"
-    ],
-    "dinner": [
-      "Green Salad (cucumber, Beet Root, Carrot,raddish)",
-      "Gutta Curry",
-      "Mix Dal (moonga Dal + Chana + Urad + Arhar",
-      "Chapati",
-      "Plain Rice",
-      "Palak Soup",
-      "Rasam",
-      "Moong Dal Halwa",
-      "Lasun Chutney"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "day": "Tuesday",
-    "breakfast": [
-      "Choice of Egg",
-      "Boiled Chana Sprout",
-      "Chocos",
-      "Bread + Butter + Jam",
-      "Coleslaw S/W",
-      "Sweet Daliya",
-      "Tomato Ketchup",
-      "Banana",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
-      "Milk"
-    ],
-    "lunch": [
-      "Peanut Chaat (60% + 40%)",
-      "Gobhi Mutter",
-      "Palak Corn",
-      "Dal Makhani",
-      "Chapati",
-      "Plain Rice",
-      "Plain Curd",
-      "Lahsun Chutney (dry)"
-    ],
-    "dinner": [
-      "Mirch Ke Tappore",
-      "Aloo Rassa",
-      "Chana Dal Tadka",
-      "Chapati/Bati",
-      "Plain Rice",
-      "Manchow Soup",
-      "Rasam",
-      "Churma",
-      "Lasun Chutney"
-    ]
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2026-12-23",
     "day": "Wednesday",
     "breakfast": [
-      "Choice of Egg",
-      "Moth Sprout (Ã Â¤ÂÃ Â¤ÂÃ Â¤ÂÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¿Ã Â¤Â¤)",
+      "Choice of Egg 2pcs",
       "Cornflakes",
-      "Bread + Butter + Jam",
-      "Gobhi Paratha",
-      "Curd",
-      "Pikcle",
-      "Cut Apple",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
-      "Milk"
-    ],
-    "lunch": [
-      "Corn Tikki",
-      "Paneer Amritsari",
-      "Chicken Home Style",
-      "Onion Rice",
-      "Chapati",
-      "Sambar",
-      "Tomato Chutney"
-    ],
-    "dinner": [
-      "Lemon + Onion",
-      "Pav Bhaji",
-      "PAV/Chapati (limited)",
-      "Veg Fried Rice",
-      "Veg Clear Soup",
-      "Rasam",
-      "Chocolate Barfi",
-      "Sweet Chutney"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "day": "Thursday",
-    "breakfast": [
-      "Choice of Egg",
-      "Moong Sprout (Ã Â¤ÂÃ Â¤ÂÃ Â¤ÂÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¿Ã Â¤Â¤)",
-      "Chocos",
-      "Bread + Butter + Jam",
-      "Palak Puri",
-      "Aloo Bhjai",
-      "Onion + Lemon",
-      "Orange",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
-      "Milk"
-    ],
-    "lunch": [
-      "Appalam Papad",
-      "Lauki Chana Dry",
-      "Veg Kofta",
-      "Dal Maharani",
-      "Chapati",
-      "Plain Rice",
-      "Sambar",
-      "Plain Curd",
-      "Pyaaz Ki Chutney"
-    ],
-    "dinner": [
-      "Lemon + Onion",
-      "Mirch Ka Salan",
-      "Pindi Chole(black Chana)",
-      "Kulcha/Chapati (ltd)",
-      "Plain Rice",
-      "Lemon Coriander Soup",
-      "Rasam",
-      "Jalebi",
-      "Pyaaz Ki Chutney"
-    ]
-  },
-  {
-    "date": "2026-12-11",
-    "day": "Friday",
-    "breakfast": [
-      "Choice of Egg",
-      "Boiled Soya Sprout",
-      "Cornflakes",
-      "Bread + Butter + Jam",
-      "Moong Dal Chilla",
-      "Sweet Daliya",
-      "Coconut Chutney",
-      "Cut Pineapple",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
-      "O"
-    ],
-    "lunch": [
-      "Koshimbir Salad",
-      "Capsicum Pitla",
-      "Aloo Gobhi",
-      "Dal Makhani",
-      "Puri/Chapati",
-      "Lemon Rice",
-      "Sambar",
-      "Plain Curd",
-      "Choco Chips I/C",
-      "Lahsun Chutney (dry)"
-    ],
-    "dinner": [
-      "Green Salad (cucumber, Beet Root, Carrot,raddish)",
-      "Tofu Masala",
-      "Egg Curry",
-      "Mix Dal Tadka",
-      "Peas Pulao",
-      "Chapati",
-      "Rasam",
-      "Shahi Tukda",
-      "Lahsun Chutney"
-    ]
-  },
-  {
-    "date": "2026-12-12",
-    "day": "Saturday",
-    "breakfast": [
-      "Choice of Egg",
-      "Boiled Mix Sprout Tadka",
-      "Chocos",
-      "Bread + Butter + Jam",
-      "Vada Pav",
-      "Sweet Daliya",
-      "Green Chutney/Lahsun Chutney/Fry Chilli",
-      "Guava",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
-      "Milk"
-    ],
-    "lunch": [
-      "Crispy Corn",
-      "Kala Chana Masala",
-      "Curd/Butter",
-      "Aloo Paratha/Chapati(limited)",
-      "Plain Rice",
-      "Sambar",
-      "Tomato Chutney"
-    ],
-    "dinner": [
-      "Bhel Puri (sep Veg & Mix with Papadi )",
-      "Sarson Ka Saag",
-      "Dal Makhani (urad Sabut + Chana Dal + Rajma)",
-      "Missi Roti/Chapati",
-      "Onion Rice",
-      "Veg Clear Soup",
-      "Rasam",
-      "Pyaaz Ki Chutney"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "day": "Sunday",
-    "breakfast": [
-      "Choice of Egg",
-      "Boiled Soya Sprout",
-      "Cornflakes",
-      "Bread + Butter + Jam",
-      "Mutter Kulcha",
-      "Onion + Lemon",
-      "Cut Apple",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
-      "Milk"
-    ],
-    "lunch": [
-      "Green Salad (cucumber, Beet Root, Carrot,raddish)",
-      "Paneer Handi",
-      "Chicken Biryani",
-      "Garlic Naan/Chapati(limited)",
-      "Dum Biryani",
-      "Sambar",
-      "Boondi Raita",
-      "Pyaaz Ki Chutney"
-    ],
-    "dinner": [
-      "Masala Fries",
-      "Veg Makhani",
-      "Tamato Dal (arhar Dal)",
-      "Chapati",
-      "Plain Rice",
-      "Rasam",
-      "Hot Badam Milk",
-      "Lahsun Chutney"
-    ]
-  },
-  {
-    "date": "2026-12-14",
-    "day": "Monday",
-    "breakfast": [
-      "Choice of Egg",
-      "Moth Sprout (Ã Â¤ÂÃ Â¤ÂÃ Â¤ÂÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¿Ã Â¤Â¤)",
-      "Chocos",
-      "Bread + Butter + Jam",
-      "Bread Pakoda",
-      "Green Chutney",
-      "Orange",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
-      "Milk"
-    ],
-    "lunch": [
-      "Green Salad (cucumber, Beet Root, Carrot,raddish)",
-      "Raw Banana Masala",
-      "Rajma Masala",
-      "Butter Dal",
-      "Chapati",
-      "Plain Rice",
-      "Plain Curd",
-      "Sambar",
-      "Lahsun Chutney (dry)"
-    ],
-    "dinner": [
-      "Green Salad (cucumber, Beet Root, Carrot,raddish)",
-      "Gobhi Mutter",
-      "Dal Makhani (urad Sabut + Chana Dal + Rajma)",
-      "Chapati",
-      "Veg Hot & Sour Soup",
-      "Gajjar Ka Halwa",
-      "Pyaaz Ki Chutney"
-    ]
-  },
-  {
-    "date": "2026-12-15",
-    "day": "Tuesday",
-    "breakfast": [
-      "Choice of Egg",
-      "Moong Sprout (Ã Â¤ÂÃ Â¤ÂÃ Â¤ÂÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¿Ã Â¤Â¤)",
-      "Cornflakes",
-      "Bread + Butter + Jam",
+      "Bread + Jam",
       "Veg Poha",
       "Sev",
-      "Onion + Lemon",
-      "Banana",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
+      "Lemon + Onion",
+      "Orange",
+      "Tea + Coffee",
       "Milk"
     ],
     "lunch": [
-      "Corn Cheese Balls",
-      "Jeera Aloo",
-      "Veg Jalfrezi",
-      "Yellow Dal Tadka",
+      "Onion Salad",
+      "Paneer Dhaba Style",
+      "Hariyali Chicken",
       "Chapati",
       "Plain Rice",
-      "Plain Curd",
-      "Sambar",
-      "Lasun Chutney"
+      "Mint Raita",
+      "Lahsun Chutney"
     ],
     "dinner": [
-      "Lemon + Onion",
-      "Khatta Meetha Pumpkin",
-      "Chole Masala",
-      "Puri/Chapati (ltd)",
-      "Jeera Rice",
-      "Tomato Soup",
-      "Rasam",
-      "Milk Cake (spel",
-      "Lahsun Chutney"
+      "Chowmein",
+      "Veg Manchurian",
+      "Arhar Dal Tadka",
+      "Veg. Fried Rice",
+      "Chapati (ltd)",
+      "Lahsun Chutney",
+      "Fruit Custsrd",
+      "Dinner 95/-"
     ]
   },
   {
-    "date": "2026-12-16",
+    "date": "2026-12-24",
+    "day": "Thursday",
+    "breakfast": [
+      "Choice of Egg 2pcs",
+      "Cornflakes",
+      "Bread + Jam",
+      "Palak Puri",
+      "Aloo Bhaji",
+      "Lemon + Onion",
+      "Pineapple",
+      "Tea + Coffee",
+      "Milk"
+    ],
+    "lunch": [
+      "Pasta Salad",
+      "Aloo Methi",
+      "Dhaba Dal",
+      "Chapati",
+      "Plain Rice",
+      "Lahsun Chutney"
+    ],
+    "dinner": [
+      "Green Salad",
+      "Veg Makhani",
+      "Butter Dal Tadka",
+      "Chapati",
+      "Plain Rice",
+      "Lahsun Chutney",
+      "Hot N Sour Soup",
+      "Note:-"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "day": "Friday",
+    "breakfast": [
+      "Choice of Egg 2pcs",
+      "Cornflakes",
+      "Bread + Jam",
+      "Suji Upma",
+      "Sweet Daliya",
+      "Adrak Chutney",
+      "Cut Apple",
+      "Tea + Coffee",
+      "Milk"
+    ],
+    "lunch": [
+      "Green Salad",
+      "Soya Handi",
+      "Moong Dal Tadka",
+      "Chapati",
+      "Plain Rice",
+      "Shahi Tukda",
+      "Lahsun Chutney"
+    ],
+    "dinner": [
+      "Green Salad",
+      "Gutta Curry",
+      "Red Masoor Tadka",
+      "Plain Rice",
+      "Chapati",
+      "Lahsun Chutney",
+      "Manchow Soup",
+      "1. Choice Off Egg (breakfast) Is Limited- (2 Egg)",
+      "3- Fruits( Breakfast ) Limited- 1 Portion",
+      "5. Chicken Dish Is Limited -2 Pc with Curry",
+      "Cost Per Meal : -"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "day": "Saturday",
+    "breakfast": [
+      "Choice of Egg 2pcs",
+      "Cornflakes",
+      "Bread + Jam",
+      "Bhaji",
+      "Pav",
+      "Onion + Lemon",
+      "Banana",
+      "Tea + Coffee",
+      "Milk"
+    ],
+    "lunch": [
+      "Green Salad",
+      "Tawa Veg.",
+      "Rajma Masala",
+      "Chapati",
+      "Plain Rice",
+      "Boondi Raita",
+      "Lahsun Chutney"
+    ],
+    "dinner": [
+      "Bhel Puri",
+      "Veg Korma",
+      "Dal Tadka",
+      "Chapati",
+      "Plain Rice",
+      "Lahsun Chutney",
+      "Tomato Soup",
+      "Breakfast 85/-"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "day": "Sunday",
+    "breakfast": [
+      "Choice of Egg 2pcs",
+      "Cornflakes",
+      "Bread + Jam",
+      "Methi Thepla",
+      "Sweet Daliya",
+      "Green Chutney",
+      "Papaya",
+      "Tea + Coffee",
+      "Milk"
+    ],
+    "lunch": [
+      "Onion Salad",
+      "Paneer Lahori",
+      "Chicken Home Style",
+      "Chapati",
+      "Plain Rice",
+      "Lahsun Chutney"
+    ],
+    "dinner": [
+      "Green Salad",
+      "Gajar Mutter",
+      "Mix Dal",
+      "Chapati",
+      "Plain Rice",
+      "Lahsun Chutney",
+      "Gajar Ka Halwa",
+      "Lunch 95/- (special 125/-)"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "day": "Monday",
+    "breakfast": [
+      "Choice of Egg 2pcs",
+      "Cornflakes",
+      "Bread + Jam",
+      "Idli",
+      "Sambhar",
+      "Coconut Chutney",
+      "Orange",
+      "Tea + Coffee",
+      "Milk"
+    ],
+    "lunch": [
+      "Green Salad",
+      "Baigan Bharta",
+      "Dal Lahsuni",
+      "Chapati",
+      "Green Peas Pulao",
+      "Mix Veg Raita",
+      "Lahsun Chutney"
+    ],
+    "dinner": [
+      "Pasta Salad",
+      "Veg Diwani Handi",
+      "Chana Dal Tadka",
+      "Plain Rice",
+      "Chapati",
+      "Lahsun Chutney",
+      "Lemon Coriander Soup",
+      "2. Milk Is Limited - 250ml",
+      "4. Dessert Is Limited -1 Portion"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "day": "Tuesday",
+    "breakfast": [
+      "Choice of Egg 2pcs",
+      "Cornflakes",
+      "Bread + Jam",
+      "Veg Poha",
+      "Sev",
+      "Lemon + Onion",
+      "Pineapple",
+      "Tea + Coffee",
+      "Milk"
+    ],
+    "lunch": [
+      "Green Salad",
+      "Gatta Curry",
+      "Black Masoor Dal",
+      "Chapati",
+      "Plain Rice",
+      "Lahsun Chutney"
+    ],
+    "dinner": [
+      "Green Salad",
+      "Achari Aloo",
+      "Rajma Rasila",
+      "Chapati",
+      "Plain Rice",
+      "Lahsun Chutney",
+      "Manchow Soup",
+      "Dinner 95/-"
+    ]
+  },
+  {
+    "date": "2026-12-30",
     "day": "Wednesday",
     "breakfast": [
-      "Choice of Egg",
-      "Boiled Chana Sprout",
-      "Chocos",
-      "Bread + Butter + Jam",
-      "Masala S/W",
+      "Choice of Egg 2pcs",
+      "Cornflakes",
+      "Bread + Jam",
+      "Gobi Parantha",
+      "Curd",
+      "Pickle",
+      "Cut Apple",
+      "Tea + Coffee",
+      "Milk"
+    ],
+    "lunch": [
+      "Onion Salad",
+      "Paneer Lababdar",
+      "Butter Chicken",
+      "Chapati",
+      "Veg Pulao",
+      "Boondi Raita",
+      "Lahsun Chutney"
+    ],
+    "dinner": [
+      "Green Salad",
+      "Lauki Chana Masala",
+      "Arhar Dal Tadka",
+      "Chapati",
+      "Plain Rice",
+      "Lahsun Chutney",
+      "Seviya Kheer"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "day": "Thursday",
+    "breakfast": [
+      "Choice of Egg 2pcs",
+      "Cornflakes",
+      "Bread + Jam",
+      "Masala Dosa",
+      "Sambar",
+      "Coconut Chutney",
+      "Banana",
+      "Tea + Coffee",
+      "Milk"
+    ],
+    "lunch": [
+      "Roasted Papad",
+      "Kadhi Pakoda",
+      "Veg. Khichdi",
+      "Raw Banana Veg.",
+      "Chapati",
+      "Plain Rice",
+      "Lahsun Chutney"
+    ],
+    "dinner": [
+      "Green Salad",
+      "Aloo Methi",
+      "Dhaba Dal",
+      "Chapati",
+      "Plain Rice",
+      "Lahsun Chutney",
+      "Tomato Soup"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "day": "Friday",
+    "breakfast": [
+      "Choice of Egg 2pcs",
+      "Cornflakes",
+      "Bread + Jam",
+      "Bread Pakoda",
       "Sweet Daliya",
       "Tomato Ketchup",
       "Papaya",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
+      "Tea + Coffee",
       "Milk"
     ],
     "lunch": [
-      "Green Salad (cucumber, Beet Root, Carrot,raddish)",
-      "Mutter Paneer (chopped Gravy)",
-      "Hariyali Chicken",
-      "Tikona Paratha",
-      "Peas Pulao",
-      "Boondi Raita",
-      "Sambar",
-      "Pyaaz Ki Chutney"
-    ],
-    "dinner": [
-      "Lemon + Onion",
-      "Pav Bhaji",
-      "Red Masoor",
-      "PAV/Chapati",
-      "Plain Rice",
-      "Rasam",
-      "Hot Choco Milk",
-      "Lahsun Chutney"
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "day": "Thursday",
-    "breakfast": [
-      "Choice of Egg",
-      "Boiled Mix Sprout Tadka",
-      "Cornflakes",
-      "Bread + Butter + Jam",
-      "Veg Upma",
-      "Sweet Daliya",
-      "Adrak Chutney",
-      "Guava",
-      "Tea + Coffee + Bv ( Tea Masala Powder Sep)",
-      "Milk"
-    ],
-    "lunch": [
-      "Green Salad (cucumber, Beet Root, Carrot,raddish)",
-      "Mix Veg",
-      "Mix Kathol",
-      "Moong Dal",
-      "Chapati",
-      "Plain Rice",
-      "Plain Curd",
-      "Sambar",
-      "Lahsun Chutney (dry)"
-    ],
-    "dinner": [
-      "Green Salad (cucumber, Beet Root, Carrot,raddish)",
-      "Sev Tomato",
+      "Green Salad",
+      "Corn Capsicum",
       "Dal Maharani",
       "Chapati",
       "Plain Rice",
-      "Sweet Corn Soup",
-      "Rasam",
-      "Pyaaz Ki Chutney"
+      "Mix Veg Raita",
+      "Lahsun Chutney"
+    ],
+    "dinner": [
+      "Green Salad",
+      "Sarso Ka Saag",
+      "Moong Dal Tadka",
+      "Missi Roti/Chapati Ltd",
+      "Plain Rice",
+      "Lahsun Chutney",
+      "Atta Halwa"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "day": "Saturday",
+    "breakfast": [
+      "Choice of Egg 2pcs",
+      "Cornflakes",
+      "Bread + Jam",
+      "Bhaji",
+      "Pav",
+      "Onion + Lemon",
+      "Orange",
+      "Tea + Coffee",
+      "Milk"
+    ],
+    "lunch": [
+      "Green Salad",
+      "Aloo Methi",
+      "Kala Chana",
+      "Chapati",
+      "Plain Rice",
+      "Lahsun Chutney"
+    ],
+    "dinner": [
+      "Aloo Chana Chat",
+      "Gobi Masala",
+      "Kali Masoor Dal",
+      "Chapati",
+      "Plain Rice",
+      "Lahsun Chutney",
+      "Hot N Sour Soup"
+    ]
+  },
+  {
+    "date": "2027-01-03",
+    "day": "Sunday",
+    "breakfast": [
+      "Choice of Egg 2pcs",
+      "Cornflakes",
+      "Bread + Jam",
+      "Suji Upma",
+      "Sweet Daliya",
+      "Adrak Chutney",
+      "Pineapple",
+      "Tea + Coffee",
+      "Milk"
+    ],
+    "lunch": [
+      "Green Salad",
+      "Paneer Makhani",
+      "Chicken Kukupaka",
+      "Chapati",
+      "Plain Rice",
+      "Rice Phirni",
+      "Lahsun Chutney"
+    ],
+    "dinner": [
+      "Green Salad",
+      "Dum Aloo",
+      "Chana Dal Tadka",
+      "Chapati",
+      "Plain Rice",
+      "Lahsun Chutney",
+      "Manchow Soup"
     ]
   }
 ]
