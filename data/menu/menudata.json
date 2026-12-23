@@ -1,200 +1,39 @@
 [
   {
-    "date": "2026-12-18",
-    "day": "Friday",
-    "breakfast": [
-      "Choice of Egg 2pcs",
-      "Cornflakes",
-      "Bread + Jam",
-      "Seviya Upma",
-      "Sweet Daliya",
-      "Adrak Chutney",
-      "Papaya",
-      "Tea + Coffee",
-      "Milk( 250ml)"
-    ],
-    "lunch": [
-      "Green Salad",
-      "Veg. Kofta Curry",
-      "Mix. Dal Tadka",
-      "Chapati",
-      "Plain Rice",
-      "Mix Veg Raita",
-      "Lahsun Chutney"
-    ],
-    "dinner": [
-      "Papdi Chat",
-      "Aloo Mutter",
-      "Moong Dal Tadka",
-      "Plain Rice",
-      "Chapati",
-      "Lahsun Chutney",
-      "Pineapple Halwa"
-    ]
-  },
-  {
-    "date": "2026-12-19",
-    "day": "Saturday",
-    "breakfast": [
-      "Choice of Egg 2pcs",
-      "Cornflakes",
-      "Bread + Jam",
-      "Masala Dosa",
-      "Sambhar",
-      "Coconut Chutney",
-      "Pineapple",
-      "Tea + Coffee",
-      "Milk"
-    ],
-    "lunch": [
-      "Crispy Corn",
-      "Black Chana Masala",
-      "Butter/Curd",
-      "Aloo Paratha",
-      "Plain Rice",
-      "Green Chutney",
-      "Lahsun Chutney"
-    ],
-    "dinner": [
-      "Green Salad",
-      "Soya Handi",
-      "Dal Masoor",
-      "Chapati",
-      "Plain Rice",
-      "Lahsun Chutney",
-      "Manchow Soup"
-    ]
-  },
-  {
-    "date": "2026-12-20",
-    "day": "Sunday",
-    "breakfast": [
-      "Choice of Egg 2pcs",
-      "Cornflakes",
-      "Bread + Jam",
-      "Masala S/W",
-      "Sweet Daliya",
-      "Tomato Ketchup",
-      "Cut Apple",
-      "Tea + Coffee",
-      "Milk"
-    ],
-    "lunch": [
-      "Onion Salad",
-      "Matar Paneer",
-      "Chicken Curry",
-      "Chapati",
-      "Biryani Pulav",
-      "Boondi Raita",
-      "Lahsun Chutney"
-    ],
-    "dinner": [
-      "Lemon + Onion",
-      "Khatta Meetha Pumpkin",
-      "Chole Masala",
-      "Puri/Chapati (ltd)",
-      "Jeera Rice",
-      "Lahsun Chutney",
-      "Boondi Raita"
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "day": "Monday",
-    "breakfast": [
-      "Choice of Egg 2pcs",
-      "Cornflakes",
-      "Bread + Jam",
-      "Aloo Paratha",
-      "Curd",
-      "Pickel",
-      "Banana",
-      "Tea + Coffee",
-      "Milk"
-    ],
-    "lunch": [
-      "Green Salad",
-      "Aloo Gobi Adraki",
-      "Rajma Rasila",
-      "Chapati",
-      "Plain Rice",
-      "Rice Kheer",
-      "Lahsun Chutney"
-    ],
-    "dinner": [
-      "Pasta Salad",
-      "Dum Aloo",
-      "Dal Maharani",
-      "Chapati",
-      "Plain Rice",
-      "Lahsun Chutney",
-      "Palak Soup"
-    ]
-  },
-  {
-    "date": "2026-12-22",
-    "day": "Tuesday",
-    "breakfast": [
-      "Choice of Egg 2pcs",
-      "Cornflakes",
-      "Bread + Jam",
-      "Onion Uttapam",
-      "Sambar",
-      "Coconut Chutney",
-      "Papaya",
-      "Tea + Coffee",
-      "Milk"
-    ],
-    "lunch": [
-      "Fryms",
-      "Kadhi Pakoda",
-      "Veg. Khichdi",
-      "Madrasi Aloo",
-      "Chapati",
-      "Plain Rice",
-      "Lahsun Chutney"
-    ],
-    "dinner": [
-      "Green Salad",
-      "Sarso Ka Saag",
-      "Dal Lahsooni",
-      "Missi Roti/Chapati Ltd",
-      "Plain Rice",
-      "Lahsun Chutney",
-      "Sooji Sheera"
-    ]
-  },
-  {
     "date": "2026-12-23",
     "day": "Wednesday",
     "breakfast": [
       "Choice of Egg 2pcs",
-      "Cornflakes",
-      "Bread + Jam",
-      "Veg Poha",
-      "Sev",
+      "Boiled Mix Sprout",
+      "Chocos",
+      "Bread + Butter + Jam",
+      "Veg Poha + Sev",
+      "Sweet Daliya",
       "Lemon + Onion",
       "Orange",
       "Tea + Coffee",
-      "Milk"
+      "Milk(250ml)"
     ],
     "lunch": [
-      "Onion Salad",
+      "Green Salad",
       "Paneer Dhaba Style",
       "Hariyali Chicken",
       "Chapati",
       "Plain Rice",
+      "Sambar",
       "Mint Raita",
       "Lahsun Chutney"
     ],
     "dinner": [
-      "Chowmein",
+      "Corn Chat",
       "Veg Manchurian",
       "Arhar Dal Tadka",
       "Veg. Fried Rice",
       "Chapati (ltd)",
+      "Rasam",
       "Lahsun Chutney",
-      "Fruit Custsrd"
+      "Fruit Custsrd",
+      "Dinner 95/-"
     ]
   },
   {
@@ -202,22 +41,26 @@
     "day": "Thursday",
     "breakfast": [
       "Choice of Egg 2pcs",
+      "Boiled Soya Bean",
       "Cornflakes",
-      "Bread + Jam",
+      "Bread + Butter + Jam",
       "Palak Puri",
       "Aloo Bhaji",
       "Lemon + Onion",
       "Pineapple",
       "Tea + Coffee",
-      "Milk"
+      "Milk(250ml)"
     ],
     "lunch": [
-      "Pasta Salad",
+      "Corn Tikki",
       "Aloo Methi",
+      "Mix Kathol",
       "Dhaba Dal",
       "Chapati",
       "Plain Rice",
-      "Lahsun Chutney"
+      "Sambar",
+      "Plain Curd",
+      "Pyaaz Ki Chutney"
     ],
     "dinner": [
       "Green Salad",
@@ -225,8 +68,11 @@
       "Butter Dal Tadka",
       "Chapati",
       "Plain Rice",
+      "Rasam",
       "Lahsun Chutney",
-      "Hot N Sour Soup"
+      "Hot N Sour Soup",
+      "Lauki Ka Halwa",
+      "Note:-"
     ]
   },
   {
@@ -234,32 +80,41 @@
     "day": "Friday",
     "breakfast": [
       "Choice of Egg 2pcs",
-      "Cornflakes",
-      "Bread + Jam",
+      "Moong Sprout",
+      "Chocos",
+      "Bread + Butter + Jam",
       "Suji Upma",
       "Sweet Daliya",
       "Adrak Chutney",
       "Cut Apple",
       "Tea + Coffee",
-      "Milk"
+      "Milk(250ml)"
     ],
     "lunch": [
       "Green Salad",
+      "Aloo Beans Mutter",
       "Soya Handi",
       "Moong Dal Tadka",
       "Chapati",
       "Plain Rice",
+      "Sambar",
+      "Plain Curd",
       "Shahi Tukda",
-      "Lahsun Chutney"
+      "Tomato Chutney"
     ],
     "dinner": [
-      "Green Salad",
+      "Mix Bhajiya",
       "Gutta Curry",
       "Red Masoor Tadka",
       "Plain Rice",
       "Chapati",
+      "Rasam",
       "Lahsun Chutney",
-      "Manchow Soup"
+      "Manchow Soup",
+      "1. Choice Off Egg (breakfast) Is Limited- (2 Egg)",
+      "3- Fruits( Breakfast ) Limited- 1 Portion",
+      "5. Chicken Dish Is Limited -2 Pc with Curry",
+      "Cost Per Meal : -"
     ]
   },
   {
@@ -267,32 +122,38 @@
     "day": "Saturday",
     "breakfast": [
       "Choice of Egg 2pcs",
+      "Moth Speout",
       "Cornflakes",
-      "Bread + Jam",
+      "Bread + Butter + Jam",
       "Bhaji",
       "Pav",
       "Onion + Lemon",
       "Banana",
       "Tea + Coffee",
-      "Milk"
+      "Milk(250ml)"
     ],
     "lunch": [
       "Green Salad",
+      "Crispy Corn",
       "Tawa Veg.",
       "Rajma Masala",
       "Chapati",
       "Plain Rice",
-      "Boondi Raita",
+      "Sambar",
+      "Mix Veg Raita",
       "Lahsun Chutney"
     ],
     "dinner": [
-      "Bhel Puri",
+      "Green Salad",
       "Veg Korma",
       "Dal Tadka",
       "Chapati",
       "Plain Rice",
+      "Rasam",
       "Lahsun Chutney",
-      "Tomato Soup"
+      "Tomato Soup",
+      "Hot Badam Milk",
+      "Breakfast 85/-"
     ]
   },
   {
@@ -300,22 +161,25 @@
     "day": "Sunday",
     "breakfast": [
       "Choice of Egg 2pcs",
-      "Cornflakes",
-      "Bread + Jam",
+      "Black Chana Sprout",
+      "Chocos",
+      "Bread + Butter + Jam",
       "Methi Thepla",
       "Sweet Daliya",
       "Green Chutney",
       "Papaya",
       "Tea + Coffee",
-      "Milk"
+      "Milk(250ml)"
     ],
     "lunch": [
-      "Onion Salad",
+      "Green Salad",
       "Paneer Lahori",
       "Chicken Home Style",
       "Chapati",
       "Plain Rice",
-      "Lahsun Chutney"
+      "Sambar",
+      "Mix Veg Raita",
+      "Pyaaz Ki Chutney"
     ],
     "dinner": [
       "Green Salad",
@@ -323,8 +187,10 @@
       "Mix Dal",
       "Chapati",
       "Plain Rice",
+      "Rasam",
       "Lahsun Chutney",
-      "Gajar Ka Halwa"
+      "Gajar Ka Halwa",
+      "Lunch 95/- (special 125/-)"
     ]
   },
   {
@@ -332,32 +198,39 @@
     "day": "Monday",
     "breakfast": [
       "Choice of Egg 2pcs",
+      "Boiled Mix Sprout",
       "Cornflakes",
-      "Bread + Jam",
+      "Bread + Butter + Jam",
       "Idli",
       "Sambhar",
       "Coconut Chutney",
       "Orange",
       "Tea + Coffee",
-      "Milk"
+      "Milk(250ml)"
     ],
     "lunch": [
-      "Green Salad",
-      "Baigan Bharta",
-      "Dal Lahsuni",
+      "Sabudana Vada",
+      "Cabbage Mutter Dry",
+      "Gatta Curry",
+      "Black Masoor Dal",
       "Chapati",
-      "Green Peas Pulao",
-      "Mix Veg Raita",
-      "Lahsun Chutney"
+      "Plain Rice",
+      "Sambar",
+      "Plain Curd",
+      "Tomato Chutney"
     ],
     "dinner": [
-      "Pasta Salad",
+      "Veg Bullets",
       "Veg Diwani Handi",
       "Chana Dal Tadka",
       "Plain Rice",
       "Chapati",
+      "Rasam",
       "Lahsun Chutney",
-      "Lemon Coriander Soup"
+      "Lemon Coriander Soup",
+      "Seviya Kheer",
+      "2. Milk Is Limited - 250ml",
+      "4. Dessert Is Limited -1 Portion"
     ]
   },
   {
@@ -365,31 +238,37 @@
     "day": "Tuesday",
     "breakfast": [
       "Choice of Egg 2pcs",
-      "Cornflakes",
-      "Bread + Jam",
-      "Veg Poha",
-      "Sev",
+      "Boiled Soya Bean",
+      "Chocos",
+      "Bread + Butter + Jam",
+      "Veg Poha + Sev",
+      "Sweet Daliya",
       "Lemon + Onion",
       "Pineapple",
       "Tea + Coffee",
-      "Milk"
+      "Milk(250ml)"
     ],
     "lunch": [
       "Green Salad",
-      "Gatta Curry",
-      "Black Masoor Dal",
+      "Sev Tomato",
+      "Gajar Matar Dry",
+      "Dal Lahsuni",
       "Chapati",
-      "Plain Rice",
+      "Green Peas Pulao",
+      "Sambar",
+      "Plain Curd",
       "Lahsun Chutney"
     ],
     "dinner": [
-      "Green Salad",
+      "Peanut Chat",
       "Achari Aloo",
       "Rajma Rasila",
       "Chapati",
       "Plain Rice",
+      "Rasam",
       "Lahsun Chutney",
-      "Manchow Soup"
+      "Manchow Soup",
+      "Dinner 95/-"
     ]
   },
   {
@@ -397,32 +276,35 @@
     "day": "Wednesday",
     "breakfast": [
       "Choice of Egg 2pcs",
+      "Moong Sprout",
       "Cornflakes",
-      "Bread + Jam",
+      "Bread + Butter + Jam",
       "Gobi Parantha",
       "Curd",
       "Pickle",
       "Cut Apple",
       "Tea + Coffee",
-      "Milk"
+      "Milk(250ml)"
     ],
     "lunch": [
-      "Onion Salad",
+      "Green Salad",
       "Paneer Lababdar",
       "Butter Chicken",
       "Chapati",
       "Veg Pulao",
+      "Sambar",
       "Boondi Raita",
-      "Lahsun Chutney"
+      "Pyaaz Ki Chutney"
     ],
     "dinner": [
-      "Green Salad",
+      "Hara Bhara Kebab",
       "Lauki Chana Masala",
       "Arhar Dal Tadka",
       "Chapati",
       "Plain Rice",
+      "Rasam",
       "Lahsun Chutney",
-      "Seviya Kheer"
+      "Hot Chocolate Milk"
     ]
   },
   {
@@ -430,32 +312,36 @@
     "day": "Thursday",
     "breakfast": [
       "Choice of Egg 2pcs",
-      "Cornflakes",
-      "Bread + Jam",
+      "Moth Speout",
+      "Chocos",
+      "Bread + Butter + Jam",
       "Masala Dosa",
       "Sambar",
       "Coconut Chutney",
       "Banana",
       "Tea + Coffee",
-      "Milk"
+      "Milk(250ml)"
     ],
     "lunch": [
-      "Roasted Papad",
+      "Green Salad",
+      "Raw Banana Veg.",
       "Kadhi Pakoda",
       "Veg. Khichdi",
-      "Raw Banana Veg.",
       "Chapati",
       "Plain Rice",
-      "Lahsun Chutney"
+      "Sambar",
+      "Tomato Chutney"
     ],
     "dinner": [
-      "Green Salad",
+      "Pasta Salad",
       "Aloo Methi",
       "Dhaba Dal",
       "Chapati",
       "Plain Rice",
+      "Rasam",
       "Lahsun Chutney",
-      "Tomato Soup"
+      "Tomato Soup",
+      "Choclate Barfi"
     ]
   },
   {
@@ -463,21 +349,24 @@
     "day": "Friday",
     "breakfast": [
       "Choice of Egg 2pcs",
+      "Black Chana Sprout",
       "Cornflakes",
-      "Bread + Jam",
+      "Bread + Butter + Jam",
       "Bread Pakoda",
       "Sweet Daliya",
       "Tomato Ketchup",
       "Papaya",
       "Tea + Coffee",
-      "Milk"
+      "Milk(250ml)"
     ],
     "lunch": [
       "Green Salad",
-      "Corn Capsicum",
+      "Corn Palak",
+      "Mix Veg",
       "Dal Maharani",
       "Chapati",
       "Plain Rice",
+      "Sambar",
       "Mix Veg Raita",
       "Lahsun Chutney"
     ],
@@ -487,6 +376,7 @@
       "Moong Dal Tadka",
       "Missi Roti/Chapati Ltd",
       "Plain Rice",
+      "Rasam",
       "Lahsun Chutney",
       "Atta Halwa"
     ]
@@ -496,31 +386,37 @@
     "day": "Saturday",
     "breakfast": [
       "Choice of Egg 2pcs",
-      "Cornflakes",
-      "Bread + Jam",
+      "Boiled Mix Sprout",
+      "Chocos",
+      "Bread + Butter + Jam",
       "Bhaji",
       "Pav",
       "Onion + Lemon",
       "Orange",
       "Tea + Coffee",
-      "Milk"
+      "Milk(250ml)"
     ],
     "lunch": [
       "Green Salad",
-      "Aloo Methi",
-      "Kala Chana",
-      "Chapati",
+      "Mix. Bhajia",
+      "Kala Chana Masala",
+      "Butter",
+      "Aloo Paratha",
       "Plain Rice",
-      "Lahsun Chutney"
+      "Sambar",
+      "Plain Curd",
+      "Pyaaz Ki Chutney"
     ],
     "dinner": [
-      "Aloo Chana Chat",
+      "Green Salad",
       "Gobi Masala",
       "Kali Masoor Dal",
       "Chapati",
       "Plain Rice",
+      "Rasam",
       "Lahsun Chutney",
-      "Hot N Sour Soup"
+      "Hot N Sour Soup",
+      "Coconut Barfi"
     ]
   },
   {
@@ -528,14 +424,15 @@
     "day": "Sunday",
     "breakfast": [
       "Choice of Egg 2pcs",
+      "Boiled Soya Bean",
       "Cornflakes",
-      "Bread + Jam",
+      "Bread + Butter + Jam",
       "Suji Upma",
       "Sweet Daliya",
       "Adrak Chutney",
       "Pineapple",
       "Tea + Coffee",
-      "Milk"
+      "Milk(250ml)"
     ],
     "lunch": [
       "Green Salad",
@@ -543,8 +440,10 @@
       "Chicken Kukupaka",
       "Chapati",
       "Plain Rice",
+      "Sambar",
+      "Boondi Raita",
       "Rice Phirni",
-      "Lahsun Chutney"
+      "Tomato Chutney"
     ],
     "dinner": [
       "Green Salad",
@@ -552,6 +451,7 @@
       "Chana Dal Tadka",
       "Chapati",
       "Plain Rice",
+      "Rasam",
       "Lahsun Chutney",
       "Manchow Soup"
     ]
